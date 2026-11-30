@@ -1,0 +1,48 @@
+{
+  "name": "@bcm/nfse",
+  "version": "0.1.0",
+  "description": "Brazilian national service invoice (NFS-e Padrão Nacional): build the DPS from plain data, sign it with an ICP-Brasil A1 certificate, submit to the Sefin Nacional over mutual TLS, cancel and fetch the DANFSe.",
+  "license": "MIT",
+  "type": "module",
+  "main": "./dist/index.js",
+  "types": "./dist/index.d.ts",
+  "exports": {
+    ".": {
+      "types": "./dist/index.d.ts",
+      "import": "./dist/index.js"
+    }
+  },
+  "files": [
+    "dist",
+    "schemas",
+    "README.md"
+  ],
+  "keywords": [
+    "nfse",
+    "nfs-e",
+    "dps",
+    "sefin",
+    "xmldsig",
+    "icp-brasil",
+    "nota fiscal"
+  ],
+  "scripts": {
+    "build": "tsc -p tsconfig.build.json",
+    "typecheck": "tsc -p tsconfig.json --noEmit",
+    "test": "vitest run"
+  },
+  "engines": {
+    "node": ">=20"
+  },
+  "dependencies": {
+    "node-forge": "^1.3.1"
+  },
+  "devDependencies": {
+    "@types/node-forge": "^1.3.11",
+    "@xmldom/xmldom": "^0.8.10",
+    "typescript": "^5.6.3",
+    "vitest": "^2.1.8",
+    "xml-crypto": "^6.0.0",
+    "xmllint-wasm": "^4.0.2"
+  }
+}

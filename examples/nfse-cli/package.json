@@ -1,0 +1,14 @@
+{
+  "name": "example-nfse-cli",
+  "version": "0.0.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "build": "tsc -p .",
+    "typecheck": "tsc -p . --noEmit",
+    "test": "tsc -p . --noEmit"
+  },
+  "dependencies": {
+    "@bcm/nfse": "0.1.0"
+  }
+}

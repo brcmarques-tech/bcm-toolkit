@@ -9,8 +9,8 @@ interfaces, so it fits an Express API, a NestJS monolith or a serverless functio
 |---|---|---|
 | [`@bcm/ai-router`](packages/ai-router) | LLM calls that survive provider outages: fallback chains across Anthropic, OpenAI and Gemini, retries, circuit breaker, per-tenant spend limits, usage accounting, prompt-injection hygiene | ✅ ready |
 | [`@bcm/payments`](packages/payments) | Card and Pix behind one gateway interface (Pagar.me v5 + offline simulator), marketplace split to the cent, payment links you own, idempotent webhooks with a charge state machine | ✅ ready |
-| `@bcm/nfse` | Brazilian national service invoice (NFS-e): DPS → signed XML → submission → DANFSe PDF | 🛠 next |
-| `@bcm/crm` | Sales pipeline: deals, tasks, reminders, AI-assisted spreadsheet import | 🗓 planned |
+| [`@bcm/nfse`](packages/nfse) | Brazilian national service invoice (NFS-e Padrão Nacional): DPS from plain data, XMLDSig with an ICP-Brasil A1 certificate, Sefin Nacional over mutual TLS, safe recovery from timeouts, cancellation, DANFSe | ✅ ready |
+| `@bcm/crm` | Sales pipeline: deals, tasks, reminders, AI-assisted spreadsheet import | 🛠 next |
 
 ## Principles
 
