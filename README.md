@@ -10,7 +10,7 @@ interfaces, so it fits an Express API, a NestJS monolith or a serverless functio
 | [`@bcm/ai-router`](packages/ai-router) | LLM calls that survive provider outages: fallback chains across Anthropic, OpenAI and Gemini, retries, circuit breaker, per-tenant spend limits, usage accounting, prompt-injection hygiene | ✅ ready |
 | [`@bcm/payments`](packages/payments) | Card and Pix behind one gateway interface (Pagar.me v5 + offline simulator), marketplace split to the cent, payment links you own, idempotent webhooks with a charge state machine | ✅ ready |
 | [`@bcm/nfse`](packages/nfse) | Brazilian national service invoice (NFS-e Padrão Nacional): DPS from plain data, XMLDSig with an ICP-Brasil A1 certificate, Sefin Nacional over mutual TLS, safe recovery from timeouts, cancellation, DANFSe | ✅ ready |
-| `@bcm/crm` | Sales pipeline: deals, tasks, reminders, AI-assisted spreadsheet import | 🛠 next |
+| [`@bcm/crm`](packages/crm) | Sales CRM core: configurable pipeline, audit trail, optimistic concurrency, automations, forecast and funnel metrics, daily digest, spreadsheet import with AI-assisted column mapping | ✅ ready |
 
 ## Principles
 
@@ -28,7 +28,7 @@ yarn typecheck
 yarn test
 ```
 
-The `examples/` folder holds runnable apps that use the built packages against the real SDKs.
+The `examples/` folder holds runnable apps that use the built packages against the real SDKs. [`crm-demo`](examples/crm-demo) shows two packages working together: the CRM imports a spreadsheet and asks the AI router to map its columns.
 
 ## License
 

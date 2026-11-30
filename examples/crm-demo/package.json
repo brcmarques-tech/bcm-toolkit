@@ -1,0 +1,18 @@
+{
+  "name": "example-crm-demo",
+  "version": "0.0.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "start": "node dist/demo.js",
+    "build": "tsc -p .",
+    "typecheck": "tsc -p . --noEmit",
+    "test": "tsc -p . --noEmit"
+  },
+  "dependencies": {
+    "@anthropic-ai/sdk": "^1.0.0",
+    "@bcm/ai-router": "0.1.0",
+    "@bcm/crm": "0.1.0",
+    "zod": "^3.23.8"
+  }
+}
