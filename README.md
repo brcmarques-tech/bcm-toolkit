@@ -11,6 +11,7 @@ interfaces, so it fits an Express API, a NestJS monolith or a serverless functio
 | [`@bcm/payments`](packages/payments) | Card and Pix behind one gateway interface (Pagar.me v5 + offline simulator), marketplace split to the cent, payment links you own, idempotent webhooks with a charge state machine | ✅ ready |
 | [`@bcm/nfse`](packages/nfse) | Brazilian national service invoice (NFS-e Padrão Nacional): DPS from plain data, XMLDSig with an ICP-Brasil A1 certificate, Sefin Nacional over mutual TLS, safe recovery from timeouts, cancellation, DANFSe | ✅ ready |
 | [`@bcm/help-videos`](packages/help-videos) | Contextual help videos: YouTube/Vimeo link parsing, privacy-friendly embeds, oEmbed metadata, videos attached to screens by route pattern, roles, search, watched badges | ✅ ready |
+| [`@bcm/whatsapp-inbox`](packages/whatsapp-inbox) | Multi-tenant WhatsApp inbox core on the official Cloud API: signed webhooks, idempotent processing, the 24-hour window, assignment, delivery statuses, quick replies | ✅ ready |
 | [`@bcm/crm`](packages/crm) | Sales CRM core: configurable pipeline, audit trail, optimistic concurrency, automations, forecast and funnel metrics, daily digest, spreadsheet import with AI-assisted column mapping | ✅ ready |
 
 ## Principles

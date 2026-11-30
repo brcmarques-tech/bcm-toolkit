@@ -1,0 +1,39 @@
+{
+  "name": "@bcm/whatsapp-inbox",
+  "version": "0.1.0",
+  "description": "Multi-tenant WhatsApp inbox core: WhatsApp Cloud API client, signed webhooks parsed into typed events, conversations with assignment, the 24-hour service window, delivery statuses, quick replies and tags.",
+  "license": "MIT",
+  "type": "module",
+  "main": "./dist/index.js",
+  "types": "./dist/index.d.ts",
+  "exports": {
+    ".": {
+      "types": "./dist/index.d.ts",
+      "import": "./dist/index.js"
+    }
+  },
+  "files": [
+    "dist",
+    "README.md"
+  ],
+  "keywords": [
+    "whatsapp",
+    "cloud-api",
+    "inbox",
+    "webhook",
+    "customer-service",
+    "chat"
+  ],
+  "scripts": {
+    "build": "tsc -p tsconfig.build.json",
+    "typecheck": "tsc -p tsconfig.json --noEmit",
+    "test": "vitest run"
+  },
+  "engines": {
+    "node": ">=20"
+  },
+  "devDependencies": {
+    "typescript": "^5.6.3",
+    "vitest": "^2.1.8"
+  }
+}
