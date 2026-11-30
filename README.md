@@ -12,6 +12,10 @@ interfaces, so it fits an Express API, a NestJS monolith or a serverless functio
 | [`@bcm/nfse`](packages/nfse) | Brazilian national service invoice (NFS-e Padrão Nacional): DPS from plain data, XMLDSig with an ICP-Brasil A1 certificate, Sefin Nacional over mutual TLS, safe recovery from timeouts, cancellation, DANFSe | ✅ ready |
 | [`@bcm/help-videos`](packages/help-videos) | Contextual help videos: YouTube/Vimeo link parsing, privacy-friendly embeds, oEmbed metadata, videos attached to screens by route pattern, roles, search, watched badges | ✅ ready |
 | [`@bcm/whatsapp-inbox`](packages/whatsapp-inbox) | Multi-tenant WhatsApp inbox core on the official Cloud API: signed webhooks, idempotent processing, the 24-hour window, assignment, delivery statuses, quick replies | ✅ ready |
+| [`@bcm/delivery`](packages/delivery) | Delivery math: distances, nearest points, ETA ranges, rule-based delivery fees in cents with a breakdown, CEP lookup and geocoding | ✅ ready |
+| [`@bcm/coupons`](packages/coupons) | Coupons with exact cents: percent/fixed/free delivery, eligibility rules, per-line allocation, race-free redemption limits | ✅ ready |
+| [`@bcm/workflow`](packages/workflow) | Persistent state machines: guards, roles, deadlines that fire on their own, after-commit effects, history, Mermaid diagrams | ✅ ready |
+| [`@bcm/scheduling`](packages/scheduling) | Opening hours and appointment slots with real time zones: exceptions, open-now, buffers, notice, capacity | ✅ ready |
 | [`@bcm/crm`](packages/crm) | Sales CRM core: configurable pipeline, audit trail, optimistic concurrency, automations, forecast and funnel metrics, daily digest, spreadsheet import with AI-assisted column mapping | ✅ ready |
 
 ## Principles

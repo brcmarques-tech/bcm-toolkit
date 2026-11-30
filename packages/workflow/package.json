@@ -1,0 +1,39 @@
+{
+  "name": "@bcm/workflow",
+  "version": "0.1.0",
+  "description": "Persistent state machines for business processes: typed states and events, guards, deadlines that fire on their own, after-commit effects, history, optimistic concurrency and Mermaid diagrams.",
+  "license": "MIT",
+  "type": "module",
+  "main": "./dist/index.js",
+  "types": "./dist/index.d.ts",
+  "exports": {
+    ".": {
+      "types": "./dist/index.d.ts",
+      "import": "./dist/index.js"
+    }
+  },
+  "files": [
+    "dist",
+    "README.md"
+  ],
+  "keywords": [
+    "state-machine",
+    "workflow",
+    "fsm",
+    "timeouts",
+    "order-status",
+    "mermaid"
+  ],
+  "scripts": {
+    "build": "tsc -p tsconfig.build.json",
+    "typecheck": "tsc -p tsconfig.json --noEmit",
+    "test": "vitest run"
+  },
+  "engines": {
+    "node": ">=20"
+  },
+  "devDependencies": {
+    "typescript": "^5.6.3",
+    "vitest": "^2.1.8"
+  }
+}

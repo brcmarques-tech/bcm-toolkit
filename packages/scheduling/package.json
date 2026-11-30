@@ -1,0 +1,39 @@
+{
+  "name": "@bcm/scheduling",
+  "version": "0.1.0",
+  "description": "Opening hours and appointment slots with real time zones: weekly hours with date exceptions, open-now and next opening, and free slots with duration, step, buffers, notice, existing bookings and capacity.",
+  "license": "MIT",
+  "type": "module",
+  "main": "./dist/index.js",
+  "types": "./dist/index.d.ts",
+  "exports": {
+    ".": {
+      "types": "./dist/index.d.ts",
+      "import": "./dist/index.js"
+    }
+  },
+  "files": [
+    "dist",
+    "README.md"
+  ],
+  "keywords": [
+    "scheduling",
+    "booking",
+    "appointments",
+    "opening-hours",
+    "slots",
+    "timezone"
+  ],
+  "scripts": {
+    "build": "tsc -p tsconfig.build.json",
+    "typecheck": "tsc -p tsconfig.json --noEmit",
+    "test": "vitest run"
+  },
+  "engines": {
+    "node": ">=20"
+  },
+  "devDependencies": {
+    "typescript": "^5.6.3",
+    "vitest": "^2.1.8"
+  }
+}
