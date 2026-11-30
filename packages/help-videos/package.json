@@ -1,0 +1,39 @@
+{
+  "name": "@bcm/help-videos",
+  "version": "0.1.0",
+  "description": "In-app help video library: parse YouTube/Vimeo links, privacy-friendly embeds, oEmbed metadata, videos attached to screens by route patterns, audience rules, search and watched tracking.",
+  "license": "MIT",
+  "type": "module",
+  "main": "./dist/index.js",
+  "types": "./dist/index.d.ts",
+  "exports": {
+    ".": {
+      "types": "./dist/index.d.ts",
+      "import": "./dist/index.js"
+    }
+  },
+  "files": [
+    "dist",
+    "README.md"
+  ],
+  "keywords": [
+    "help",
+    "onboarding",
+    "video",
+    "youtube",
+    "vimeo",
+    "oembed"
+  ],
+  "scripts": {
+    "build": "tsc -p tsconfig.build.json",
+    "typecheck": "tsc -p tsconfig.json --noEmit",
+    "test": "vitest run"
+  },
+  "engines": {
+    "node": ">=20"
+  },
+  "devDependencies": {
+    "typescript": "^5.6.3",
+    "vitest": "^2.1.8"
+  }
+}
