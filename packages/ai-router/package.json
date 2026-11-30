@@ -1,0 +1,24 @@
+{
+  "name": "@bcm/ai-router",
+  "version": "0.1.0",
+  "description": "Multi-provider LLM router: ordered fallback chains, retries with backoff, circuit breaker, spend budgets and usage accounting. Framework-agnostic, zero runtime dependencies.",
+  "license": "MIT",
+  "type": "module",
+  "main": "./dist/index.js",
+  "types": "./dist/index.d.ts",
+  "exports": {
+    ".": { "types": "./dist/index.d.ts", "import": "./dist/index.js" }
+  },
+  "files": ["dist", "README.md"],
+  "keywords": ["llm", "ai", "router", "fallback", "circuit-breaker", "anthropic", "openai", "gemini"],
+  "scripts": {
+    "build": "tsc -p tsconfig.build.json",
+    "typecheck": "tsc -p tsconfig.json --noEmit",
+    "test": "vitest run"
+  },
+  "engines": { "node": ">=20" },
+  "devDependencies": {
+    "typescript": "^5.6.3",
+    "vitest": "^2.1.8"
+  }
+}

@@ -1,0 +1,35 @@
+# bcm-toolkit
+
+Building blocks for SaaS backends, based on problems I've solved in production and reimplemented
+from scratch as standalone, framework-agnostic TypeScript packages. Each package keeps its core free of any web
+framework or ORM and talks to your infrastructure (database, cache, queue) through small
+interfaces, so it fits an Express API, a NestJS monolith or a serverless function with the same code.
+
+| Package | What it solves | Status |
+|---|---|---|
+| [`@bcm/ai-router`](packages/ai-router) | LLM calls that survive provider outages: fallback chains across Anthropic, OpenAI and Gemini, retries, circuit breaker, per-tenant spend limits, usage accounting, prompt-injection hygiene | ✅ ready |
+| `@bcm/payments` | One gateway interface for card, Pix, subscriptions and payment links, with signed webhook handling | 🛠 next |
+| `@bcm/nfse` | Brazilian national service invoice (NFS-e): DPS → signed XML → submission → DANFSe PDF | 🗓 planned |
+| `@bcm/crm` | Sales pipeline: deals, tasks, reminders, AI-assisted spreadsheet import | 🗓 planned |
+
+## Principles
+
+- **Core first.** Business logic is plain TypeScript, and framework adapters are thin wrappers around it.
+- **Bring your own storage.** Persistence happens through interfaces with in-memory defaults. Nothing assumes Postgres, Redis or a particular ORM.
+- **Official SDKs, injected.** Third-party clients are passed in, so you control their versions and credentials.
+- **Tested behaviour, not just code paths.** Failure handling (timeouts, partial failures, concurrency) has explicit tests with a fake clock.
+
+## Development
+
+```console
+yarn install
+yarn build
+yarn typecheck
+yarn test
+```
+
+The `examples/` folder holds runnable apps that use the built packages against the real SDKs.
+
+## License
+
+MIT © Bruno Cardoso Marques

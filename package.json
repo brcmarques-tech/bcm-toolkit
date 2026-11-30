@@ -1,0 +1,22 @@
+{
+  "name": "bcm-toolkit",
+  "private": true,
+  "description": "Framework-agnostic building blocks for SaaS backends: AI routing, payments, invoicing, CRM.",
+  "license": "MIT",
+  "workspaces": [
+    "packages/*",
+    "examples/*"
+  ],
+  "scripts": {
+    "build": "yarn workspaces run build",
+    "test": "yarn workspaces run test",
+    "typecheck": "yarn workspaces run typecheck"
+  },
+  "engines": {
+    "node": ">=20"
+  },
+  "devDependencies": {
+    "@types/node": "^20",
+    "typescript": "^5.6.3"
+  }
+}
