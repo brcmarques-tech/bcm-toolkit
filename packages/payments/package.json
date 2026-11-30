@@ -1,0 +1,40 @@
+{
+  "name": "@bcm/payments",
+  "version": "0.1.0",
+  "description": "Gateway-agnostic payments for Brazilian SaaS: card and Pix charges, split, own payment links, idempotent webhooks with a charge state machine. Pagar.me v5 adapter and an offline simulator included.",
+  "license": "MIT",
+  "type": "module",
+  "main": "./dist/index.js",
+  "types": "./dist/index.d.ts",
+  "exports": {
+    ".": {
+      "types": "./dist/index.d.ts",
+      "import": "./dist/index.js"
+    }
+  },
+  "files": [
+    "dist",
+    "README.md"
+  ],
+  "keywords": [
+    "payments",
+    "pix",
+    "pagarme",
+    "split",
+    "webhook",
+    "payment-link",
+    "brazil"
+  ],
+  "scripts": {
+    "build": "tsc -p tsconfig.build.json",
+    "typecheck": "tsc -p tsconfig.json --noEmit",
+    "test": "vitest run"
+  },
+  "engines": {
+    "node": ">=20"
+  },
+  "devDependencies": {
+    "typescript": "^5.6.3",
+    "vitest": "^2.1.8"
+  }
+}
